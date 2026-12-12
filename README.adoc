@@ -12,6 +12,7 @@
 :url-lychee: https://lychee.cli.rs/
 :url-pages: https://rdavid.github.io/
 :url-reuse: https://reuse.software/
+:url-tombi: https://tombi-toml.github.io/tombi/
 :url-typos: https://github.com/crate-ci/typos
 :url-yamllint: https://yamllint.readthedocs.io/
 :url-zenburn: https://github.com/jnurmine/Zenburn
@@ -45,6 +46,7 @@ GitHub Actions run
 {url-conform}[`conform`],
 {url-lychee}[`lychee`],
 {url-reuse}[`reuse`],
+{url-tombi}[`tombi`],
 {url-typos}[`typos`],
 {url-yamllint}[`yamllint`], and
 {url-zizmor}[`zizmor`].
